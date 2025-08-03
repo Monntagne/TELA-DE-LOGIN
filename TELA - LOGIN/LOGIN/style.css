@@ -1,0 +1,69 @@
+/*
+.color1 { #282832 };
+.color2 { #77181e };
+.color3 { #a92727 };
+.color4 { #c6d6d6 };
+.color5 { #dee7e7 };
+*/
+
+body{
+    background-color: #77181e;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    margin: 5px;
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    color: #000000;
+    text-align: center;
+    font-size: 10px;
+    width: 150px;
+}
+
+.logar{
+    height: 300px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #dee7e7;
+    color: #000000;
+    border-radius: 20px;
+    font-size: 15px;
+}
+.titulo{
+    margin: 10px;
+    font-size: 35px;
+}
+.usuario{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+}
+
+.senha{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+}
+.bntlogar{    
+    border: none;
+    background-color: #a92727;
+    color: #fff;
+    width: 150px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
